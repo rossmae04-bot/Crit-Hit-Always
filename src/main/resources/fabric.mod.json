@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "alwayscrit",
+  "version": "2.0.0",
+  "name": "Always Critical",
+  "description": "Melee weapons and tools always do critical-hit damage",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.alwayscrit.AlwaysCrit"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
